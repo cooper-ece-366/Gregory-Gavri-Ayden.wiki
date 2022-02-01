@@ -7,7 +7,7 @@ App for a user who would like to:
   * (UR-4) View other's and their friends road trips  
   * (UR-5) Users' need to be able to make accounts 
 
-#System Requirements
+# System Requirements
   * (SR-1) The user will access the page via a web app via a desktop or mobile browser 
 
 # Functional Requirements 
