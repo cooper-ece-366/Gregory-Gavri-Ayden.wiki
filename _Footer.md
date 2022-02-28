@@ -1,4 +1,5 @@
 # Business Outcomes
+![WhatsApp Image 2022-02-28 at 3 40 35 PM](https://user-images.githubusercontent.com/10522254/156060640-7060b1df-b3d6-4517-abe8-f7c2c3bb5f54.jpeg)
 ## User Requirements
 _in no particular order_
 
