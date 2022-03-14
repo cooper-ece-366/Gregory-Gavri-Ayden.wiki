@@ -20,6 +20,7 @@ _in no particular order_
 * (SR-2) The Service will need to communicate with the Maps API to retrieve ratings and locations
 * (SR-3) The Service will need to access to a database that will store all the User information as well as the Trips
 * (SR-4) A google api account is needed to allow login and maps api requests. 
+* (SR-5) A script is needed to generate preliminary data
 
 ## Functional Requirements
 
