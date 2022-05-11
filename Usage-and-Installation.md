@@ -1,4 +1,4 @@
-#Usage and Installation 
+# Usage and Installation 
 
 ## Pre-requisite 
 - Java version 17 (I used 17.0.2) 
